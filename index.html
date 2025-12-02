@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pens Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="fade-in">
+        <h2>Pens Store</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- CONTENT -->
+    <div class="container fade-in">
+        <h3>Popular Pens</h3>
+
+        <div class="grid">
+
+            <!-- 10 Pen Cards -->
+            <div class="card scale-up">
+                <img
+                    src="https://th.bing.com/th/id/OIP.s6IxYr_5MSmuXiotxdzMugHaHa?w=220&h=220&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                <h4>Sapphire Roller</h4>
+                <p class="price">₹749</p>
+            </div>
+
+            <div class="card scale-up">
+                <img src="https://th.bing.com/th/id/OIP.UuofiNGppdahYqIrRrZ-_QHaHG?w=184&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                <h4>Ebony Fountain</h4>
+                <p class="price">₹1,999</p>
+            </div>
+
+            <div class="card scale-up">
+                <img src="https://th.bing.com/th/id/OIP.ejhSuS819y_Jl1R0CP2CPwHaEX?w=250&h=150&c=6&o=7&dpr=1.3&pid=1.7&rm=3">
+                <h4>Nimbus Gel</h4>
+                <p class="price">₹299</p>
+            </div>
+
+            <div class="card scale-up">
+                <img src="https://th.bing.com/th/id/OIP.L9qhaL2rAzHgRPibN9tWmwHaE8?w=279&h=186&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                <h4>Aurora Classic</h4>
+                <p class="price">₹2,499</p>
+            </div>
+
+            <div class="card scale-up">
+                <img src="https://th.bing.com/th/id/OIP.JdrrsEIMNDMJ61XZV1JJAgHaHa?w=199&h=199&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                <h4>Cobalt Metal Pen</h4>
+                <p class="price">₹499</p>
+            </div>
+
+            <div class="card scale-up">
+                <img src="https://th.bing.com/th/id/OIP.Za64ijxZ2DO0r-TwutCJ7AHaHa?w=180&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                <h4>Royal Signature Pen</h4>
+                <p class="price">₹1,299</p>
+            </div>
+
+            <div class="card scale-up">
+                <img src="https://th.bing.com/th/id/OIP.9VgibXHu-pldq1EDHl30zQHaHO?w=201&h=195&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                <h4>Shadow Black Pen</h4>
+                <p class="price">₹899</p>
+            </div>
+
+            <div class="card scale-up">
+                <img src="https://th.bing.com/th/id/OIP.Y4tdNqXh2VWNl12mBTT3VgHaE8?w=291&h=194&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                <h4>Ocean Blue Gel</h4>
+                <p class="price">₹199</p>
+            </div>
+
+            <div class="card scale-up">
+                <img src="https://th.bing.com/th?q=Waterman+Ballpoint+Pen&w=120&h=120&c=1&rs=1&qlt=70&o=7&cb=1&dpr=1.3&pid=InlineBlock&rm=3&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1&mw=247">
+                <h4>Jetstream Premium</h4>
+                <p class="price">₹1,799</p>
+            </div>
+
+            <div class="card scale-up">
+                <img src="https://th.bing.com/th/id/OIP.Y4tdNqXh2VWNl12mBTT3VgHaE8?w=291&h=194&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                <h4>Golden Crest Pen</h4>
+                <p class="price">₹2,999</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- STICKY BOTTOM FORM -->
+    <div class="bottom-form slide-up">
+        <form class="form-box">
+            <select>
+                <option>Sapphire Roller — ₹749</option>
+                <option>Ebony Fountain — ₹1,999</option>
+                <option>Nimbus Gel — ₹299</option>
+                <option>Aurora Classic — ₹2,499</option>
+                <option>Cobalt Metal Pen — ₹499</option>
+                <option>Royal Signature Pen — ₹1,299</option>
+                <option>Shadow Black Pen — ₹899</option>
+                <option>Ocean Blue Gel — ₹199</option>
+                <option>Jetstream Premium — ₹1,799</option>
+                <option>Golden Crest Pen — ₹2,999</option>
+            </select>
+
+            <input type="number" placeholder="Qty" value="1" min="1">
+            <input type="text" placeholder="Pincode">
+
+            <button type="submit" class="btn-anim">Order</button>
+        </form>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="fade-in">
+        © <span id="year"></span> Pens Store. All Rights Reserved.
+    </footer>
+
+    <script>
+        document.getElementById("year").innerText = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
